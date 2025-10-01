@@ -1,0 +1,93 @@
+.registration-page-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg);
+  padding: 2rem;
+}
+
+.registration-form-wrapper {
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  border-radius: 12px;
+  padding: 2rem;
+  width: 100%;
+  max-width: 420px;
+  animation: slideDown 0.6s ease-out;
+}
+
+.registration-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-align: center;
+  color: var(--text);
+  margin-bottom: 1.5rem;
+}
+
+.registration-error {
+  margin-bottom: 1rem;
+  color: #ef4444; /* Giữ màu đỏ cho lỗi */
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+.registration-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.input-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+  color: var(--text);
+}
+
+.registration-input {
+  width: 100%;
+  padding: 0.5rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+}
+
+.registration-input:focus {
+  outline: none;
+  border-color: var(--brand);
+  box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.3); /* <-- THAY ĐỔI */
+}
+
+.registration-button {
+  width: 100%;
+  background: var(--brand); /* <-- THAY ĐỔI */
+  color: #fff;
+  padding: 0.75rem 0;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.registration-button:hover {
+  background: var(--brand-accent); /* <-- THAY ĐỔI */
+}
+
+.login-link {
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+.login-link a {
+  color: var(--brand); /* <-- THAY ĐỔI */
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.login-link a:hover {
+  text-decoration: underline;
+  color: var(--brand-accent); /* <-- THAY ĐỔI */
+}

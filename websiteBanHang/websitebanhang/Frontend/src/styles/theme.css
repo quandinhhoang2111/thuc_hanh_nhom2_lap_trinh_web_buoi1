@@ -1,0 +1,158 @@
+:root{
+  /* Bảng màu Xanh - Tím mới */
+  --brand-blue: #4f46e5;       /* Xanh dương đậm (Indigo) */
+  --brand-purple: #8b5cf6;     /* Tím hiện đại (Violet) */
+  
+  /* HIỆU ỨNG CHIA ĐÔI MÀU SẮC */
+  --brand-gradient: linear-gradient(to right, 
+    var(--brand-blue) 0%, 
+    var(--brand-blue) 50%, 
+    var(--brand-purple) 50%, 
+    var(--brand-purple) 100%
+  );
+  
+  /* Các màu chính: xanh cho nút, tím cho giá và hover */
+  --brand: var(--brand-blue); 
+  --brand-accent: var(--brand-purple);
+
+  /* Các màu khác giữ nguyên */
+  --bg:#f5f5f7;
+  --text:#111;
+  --muted:#6b7280;
+  --card:#fff;
+  --ok:#10b981;
+}
+
+html,body{
+  background:var(--bg);
+  color:var(--text);
+  font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;
+}
+
+.container{max-width:1200px;margin:0 auto;padding:0 16px;}
+a{text-decoration:none;color:inherit}
+
+/* Top bar */
+.topbar{background:#f6f6f6;border-bottom:1px solid #eee;font-size:13px}
+.topbar .container{display:flex;justify-content:space-between;align-items:center;height:36px}
+.topbar .link{color:#444;margin-right:16px}
+.topbar .right .link{margin-left:12px}
+
+/* Header */
+.header{
+  background:var(--brand-gradient); /* Tự động dùng gradient mới */
+  color:#fff;
+}
+.header-inner{display:grid;grid-template-columns:220px 1fr 340px;gap:16px;align-items:center;padding:12px 0}
+.header .logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;font-size:20px}
+.header .logo img{height:40px;border-radius:6px}
+.header .search{display:flex;gap:8px}
+.header .search input{flex:1;padding:12px 14px;border:none;border-radius:8px}
+.btn{border:none;border-radius:8px;padding:10px 14px;font-weight:700;cursor:pointer}
+.btn-primary{background:#fff;color:var(--brand)}
+.header-actions{display:flex;gap:14px;justify-content:flex-end}
+.header-actions .action{display:flex;align-items:center;gap:6px;color:#fff;font-weight:700}
+
+/* Nav */
+.nav{background:#fff;border-bottom:1px solid #eee}
+.nav-inner{height:44px;display:flex;align-items:center}
+.nav-list{display:flex;gap:18px;list-style:none;margin:0;padding:0}
+.nav-item a{font-weight:700}
+
+/* Hero (banner) */
+.hero { margin:14px 0; }
+
+.hero .hero-slider{
+  border-radius:12px;
+  overflow: visible;
+  position: relative;
+}
+
+.hero .hero-slide.no-crop {
+  position: relative;
+  width: 100%;
+  max-height: 420px;
+  overflow: hidden;
+  border-radius: 12px;
+  background: #f0f2f5;
+}
+
+.hero .hero-media {
+  width: 100%;
+  height: 420px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero .hero-img-contain {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .hero .hero-slide.no-crop {
+    max-height: 280px;
+  }
+  .hero .hero-media {
+    height: 280px;
+  }
+}
+
+/* Sections */
+.p-section{margin:12px 0 24px}
+.p-head{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px}
+.p-head h2{font-size:20px;margin:0}
+.p-head .view-all{color:var(--brand-accent);font-weight:700}
+
+/* Product card */
+.p-card{background:var(--card);border-radius:12px;padding:12px;box-shadow:0 2px 10px rgba(0,0,0,.06);height:100%}
+.p-card .thumb{display:block;position:relative;aspect-ratio:1/1;overflow:hidden;border-radius:10px;background:#fff}
+.p-card img{width:100%;height:100%;object-fit:contain}
+.badge{position:absolute;left:8px;top:8px;padding:4px 8px;border-radius:6px;font-size:12px;font-weight:800;color:#fff}
+.badge-sale{background:var(--brand)}
+.badge-install{background:var(--ok);top:auto;bottom:8px}
+.p-card .info{margin-top:10px}
+.p-card .name{font-size:14px;line-height:1.35;height:38px;overflow:hidden;margin:0 0 6px}
+.price{display:flex;align-items:center;gap:8px}
+.price .current{color:var(--brand-accent);font-size:16px}
+.price .old{color:var(--muted);text-decoration:line-through;font-size:12px}
+.price .off{color:var(--brand-accent);font-weight:800;font-size:12px}
+
+/* Footer */
+.footer{background:#111;color:#e5e7eb;margin-top:24px}
+.footer-inner{display:grid;grid-template-columns:repeat(3,1fr);gap:24px;padding:24px 0}
+.footer h4{color:#fff;margin:0 0 8px}
+.footer ul{list-style:none;margin:0;padding:0}
+.footer-bottom{text-align:center;padding:10px 0;border-top:1px solid #333;color:#bbb;font-size:13px}
+
+/* Slick arrows (banner slider) */
+.slick-prev, .slick-next {
+  width: 48px;
+  height: 48px;
+  background: rgba(255, 255, 255, 0.9) !important;
+  border-radius: 50%;
+  box-shadow: 0 4px 12px rgba(0,0,0,.15);
+  z-index: 10;
+  top: 50%;
+  transform: translateY(-50%);
+  transition: all 0.25s ease;
+}
+
+.slick-prev { left: 16px; }
+.slick-next { right: 16px; }
+
+.slick-prev:hover, .slick-next:hover {
+  background: var(--brand) !important;
+}
+.slick-prev:hover:before, .slick-next:hover:before {
+  color: #fff;
+}
+
+.slick-prev:before, .slick-next:before {
+  font-size: 22px;
+  color: var(--brand);
+  opacity: 1;
+}

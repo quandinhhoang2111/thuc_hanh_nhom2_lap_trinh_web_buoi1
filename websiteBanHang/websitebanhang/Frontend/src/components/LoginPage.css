@@ -1,0 +1,105 @@
+.login-page-container {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: var(--bg);
+  padding: 2rem;
+}
+
+.login-form-wrapper {
+  background: #fff;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  border-radius: 12px;
+  padding: 2rem;
+  width: 100%;
+  max-width: 400px;
+  animation: slideDown 0.6s ease-out;
+}
+
+.login-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  text-align: center;
+  color: var(--text);
+  margin-bottom: 1.5rem;
+}
+
+.login-error {
+  margin-bottom: 1rem;
+  color: #ef4444; /* Giữ màu đỏ cho lỗi */
+  font-size: 0.875rem;
+  text-align: center;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.input-label {
+  font-size: 0.875rem;
+  font-weight: 500;
+  margin-bottom: 0.25rem;
+  color: var(--text);
+}
+
+.login-input {
+  width: 100%;
+  padding: 0.5rem 1rem;
+  border: 1px solid #d1d5db;
+  border-radius: 8px;
+}
+
+.login-input:focus {
+  outline: none;
+  border-color: var(--brand);
+  box-shadow: 0 0 0 2px rgba(79, 70, 229, 0.3); /* <-- THAY ĐỔI */
+}
+
+.login-button {
+  width: 100%;
+  background: var(--brand); /* <-- THAY ĐỔI */
+  color: #fff;
+  padding: 0.75rem 0;
+  border: none;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.login-button:hover {
+  background: var(--brand-accent); /* <-- THAY ĐỔI */
+}
+
+.signup-link, .bottom-links {
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 0.875rem;
+  color: var(--muted);
+}
+
+.signup-link a,
+.bottom-links a {
+  color: var(--brand); /* <-- THAY ĐỔI */
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.signup-link a:hover,
+.bottom-links a:hover {
+  text-decoration: underline;
+  color: var(--brand-accent); /* <-- THAY ĐỔI */
+}
+
+.divider-container {
+  display: flex;
+  align-items: center;
+  margin: 1.5rem 0;
+}
+.divider-line { flex: 1; height: 1px; background: #e5e7eb; }
+.divider-text { margin: 0 0.75rem; color: var(--muted); font-size: 0.875rem; }
+
+.social-login-container { display: flex; justify-content: center; }

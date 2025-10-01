@@ -1,0 +1,42 @@
+.rating-filter {
+  margin-top: 10px;
+}
+
+.rating-filter h4,
+.rating-filter label {
+  font-size: 14px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  display: block;
+  color: #333;
+}
+
+.rating-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 6px;
+  cursor: pointer;
+  transition: color 0.2s ease;
+}
+
+.rating-row:hover {
+  color: #d0011b; /* hover đổi chữ sang đỏ */
+}
+
+.star-icon.filled {
+  color: #faca51; /* vàng đặc */
+  font-size: 14px;
+  margin-right: 2px;
+}
+
+.star-icon.empty {
+  color: #faca51; /* viền vàng */
+  font-size: 14px;
+  margin-right: 2px;
+}
+
+.rating-row span {
+  margin-left: 4px;
+  font-size: 14px;
+  color: #333;
+}

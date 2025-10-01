@@ -1,0 +1,105 @@
+.header {
+  background: var(--brand-gradient); /* Sử dụng gradient chia đôi đã định nghĩa */
+  padding: 8px 0;
+  color: #fff;
+}
+
+.header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 0 16px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  text-decoration: none;
+  color: #fff;
+  font-size: 22px;
+  font-weight: bold;
+}
+.logo img {
+  height: 36px;
+}
+
+
+
+/* Thanh tìm kiếm */
+.search {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  max-width: 700px;
+  border: 2px solid #fff; /* Đổi viền thành màu trắng cho nổi bật */
+  border-radius: 4px;
+  overflow: hidden;
+  background: #fff;
+}
+
+.search-input {
+  flex: 1;
+  border: none;
+  padding: 12px 14px;
+  outline: none;
+  font-size: 14px;
+  color: #333;
+}
+
+.search-input::placeholder {
+  color: #9ca3af;
+}
+
+.btn-search {
+  background: transparent;
+  border: none;
+  padding: 0 20px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.btn-search i {
+  font-size: 18px;
+  color: #000;
+  transition: color 0.2s ease;
+}
+
+.search.focused .btn-search i,
+.btn-search:hover i {
+  color: var(--brand-purple); /* Đổi màu icon khi hover/focus sang tím */
+}
+
+/* Actions bên phải */
+.header-actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 14px;
+  color: #fff;
+}
+.header-actions .action {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  cursor: pointer;
+}
+.header-actions .action.link {
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+}
+.header-actions .action.link:hover {
+  text-decoration: underline;
+}
+.header-actions .divider {
+  color: rgba(255, 255, 255, 0.6);
+}
+.header-actions .cart i {
+  font-size: 20px;
+}
